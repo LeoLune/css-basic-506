@@ -5,16 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>대한민국 구석구석 클론코딩</title>
 
-    <link rel="stylesheet" href="css/reset.css" />
-    <!-- 디자인 토큰(CSS 변수): 다른 CSS보다 먼저 연결 -->
-    <link rel="stylesheet" href="css/tokens.css" />
     <link
       rel="stylesheet"
       as="style"
       crossorigin
       href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-gov-dynamic-subset.min.css"
     />
+    <link rel="stylesheet" href="css/reset.css" />
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="css/swiper.css" />
+    <!-- 디자인 토큰(CSS 변수): 다른 CSS보다 먼저 연결 -->
+    <link rel="stylesheet" href="css/tokens.css" />
     <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+
+    <!-- swPromoBanner -->
+    <script src="js/swPromoBanner.js" defer></script>
+    <script src="js/script.js" defer></script>
   </head>
   <body>
     <div class="wrap">
@@ -577,12 +590,15 @@
                   </em>
                   <div class="tit">
                     <strong>
-                      시와 기도, 그림이 머문 자리 따라 걷는 용인 여행
+                      [지역관광 부스터 체험기] 전북 정읍 당일치기 여행 코스 ::
+                      내장산, 익산 미륵사지
                     </strong>
                   </div>
                   <p>
-                    (연습용 문구) 여행기사를 AI가 요약한 내용이 들어가는
-                    자리예요. 원본은 여섯 줄이 넘으면 말줄임표로 잘라요.
+                    경북 안동구시장에서 맛과 멋을 동시에 즐길 수 있는 데이트립을
+                    소개합니다. 찜닭골목, 아차가 맘모스베이커리, 신세동벽화마을,
+                    월영교 등 다양한 먹거리와 아름다운 풍경이 어우러져 안동의
+                    하루를 풍성하게 만들어 줍니다.
                   </p>
                   <span class="thumbs">
                     <img src="assets/images/hero_img_1_4.png" alt="" />
@@ -635,11 +651,17 @@
                     사용자 후기
                   </em>
                   <div class="tit">
-                    <strong>[맛따라 멋따라] 충북 단양구경시장 -데이트립</strong>
+                    <strong>
+                      [맛따라 멋따라] 경북 안동구시장연합- 데이트립
+                    </strong>
                   </div>
                   <p>
-                    (연습용 문구) 사용자 후기를 AI가 요약한 내용이 들어가는
-                    자리예요. 제목이 짧은 카드도 있어요.
+                    삼척의 도경리역과 황영조 기념공원은 올림픽 마라톤
+                    금메달리스트 황영조의 발자취를 따라가는 여행지입니다.
+                    도경리역은 일제강점기 건축물로, 황영조 기념공원에서는 그의
+                    업적을 기리는 동상과 전시가 마련되어 있습니다. 바다를
+                    내려다보며 마라톤의 역사를 느낄 수 있는 이곳은 스포츠와
+                    자연이 어우러진 특별한 경험을 제공합니다.
                   </p>
                   <span class="thumbs">
                     <img src="assets/images/hero_img_1_5.png" alt="" />
@@ -693,11 +715,17 @@
                   </em>
                   <div class="tit">
                     <strong>
-                      (연습용 문구) 제목이 두 줄을 넘을 만큼 아주 길면 원본은 두
-                      줄까지만 보여 주고 나머지는 말줄임표로 잘라요
+                      산자락 간이역에서 몬주익의 영광까지, 시간을 달리는 삼척
+                      여행
                     </strong>
                   </div>
-                  <p>(연습용 문구) 요약 내용이 들어가는 자리예요.</p>
+                  <p>
+                    영광 법성포는 백제 불교의 최초 도래지로, 마라난타 존자가
+                    처음 발을 디딘 역사적인 성지입니다. 울창한 숲길과 조선 시대
+                    성곽이 어우러진 이곳은 고대 불교의 흔적과 자연의 아름다움을
+                    동시에 경험할 수 있는 매력적인 여행지입니다. 법성포의 명소인
+                    법성진 성곽과 숲쟁이에서 역사와 생태의 조화를 느껴보세요.
+                  </p>
                   <span class="thumbs">
                     <img src="assets/images/hero_img_1_6.png" alt="" />
                   </span>
@@ -752,15 +780,150 @@
                 </button>
               </div>
             </div>
-            <!-- 점 모양 페이지 표시: 점은 Swiper가 만들어요 -->
-            <div class="swiper-pagination swiper-pagination-bullets"></div>
+<<<<<<< HEAD
           </div>
         </section>
+=======
+>>>>>>> 8b71481fcf7467d88caa3e6796dab6323fbf16d1
 
-        <!-- 홍보 배너 영역 1 -->
-        <section>
-          <!-- swiper slide -->
-          <div></div>
+        <!-- 홍보 배너 영역 1 (2026-11-30 원본 구조 기준, docs/reference/promo-banner.md 참고) -->
+        <section class="promo-banner">
+          <!-- 슬라이드: Swiper 구조(swiper > swiper-wrapper > swiper-slide), 원본 6장 중 3장만 (정지 화면용) -->
+          <!-- 원본은 슬라이드마다 배경색이 달라요(데이터로 들어감: data/promo-banner.json) -->
+          <!-- Swiper -->
+          <div class="swiper sw-promo-banner">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide" style="background-color: #f7f4ef">
+                <a href="#">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_1_left.png" alt="" />
+                  </span>
+                  <span class="banner-img right">
+                    <img src="assets/images/promo_banner_1_right.png" alt="" />
+                  </span>
+                  <span class="cont">
+                    <strong style="color: #ff3109"
+                      >여행상품 최대 30% 할인! 지역관광 부스터
+                    </strong>
+                    <p style="color: #000000">
+                      국내 10개 여행사와 함께, 인구감소지역의<br />
+                      다채로운 매력을 경험할 수 있는 특별한 여행 상품을
+                      만나보세요!
+                    </p>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="background-color: #1a1519">
+                <a href="#">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_2_left.png" alt="" />
+                  </span>
+                  <span class="banner-img right">
+                    <img src="assets/images/promo_banner_2_right.png" alt="" />
+                  </span>
+                  <span class="cont">
+                    <strong style="color: #fff">
+                      방한 외국인 관광객 2,000만 명 돌파!
+                    </strong>
+                    <p style="color: #fff">
+                      대한민국 관광이 새로운 역사를 썼습니다
+                    </p>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="background-color: #4aadff">
+                <a href="#">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_3_left.png" alt="" />
+                  </span>
+                  <span class="banner-img right">
+                    <img src="assets/images/promo_banner_3_right.png" alt="" />
+                  </span>
+                  <span class="cont">
+                    <strong style="color: #fff">
+                      대한민국 명소발굴 100x100 프로젝트 <br />
+                      프로방랑러의 도장깨기 겨울편
+                    </strong>
+                    <p style="color: #fff">
+                      우리나라 명소 다녀오고 경품 받아가세요! <br />
+                      이벤트 일정: 2026.11.02~11.30
+                    </p>
+                  </span>
+                </a>
+              </div>
+              <div class="swiper-slide" style="background-color: #ffc53d">
+                <a href="#">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_4_left.png" alt="" />
+                  </span>
+                  <span class="banner-img right">
+                    <img src="assets/images/promo_banner_4_right.png" alt="" />
+                  </span>
+                  <span class="cont">
+                    <strong style="color: #000000">
+                      국내여행, 반값으로 떠날 기회 🍁
+                    </strong>
+                    <p style="color: #000000">
+                      지역사랑 휴가지원 사업<br />
+                      올가을 9개 지역 신규 추가!
+                    </p>
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <div class="page-btn">
+              <div class="swiper-pagination"></div>
+              <div class="rolling">
+                <button class="icon-pg-play" aria-label="홍보배너 롤링 재생">
+                  <span class="stop">
+                    <span>
+                      <svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <rect
+                          x="5"
+                          y="3"
+                          width="5"
+                          height="18"
+                          rx="2.5"
+                          fill="#3D3D43"
+                        />
+                        <rect
+                          x="14"
+                          y="3"
+                          width="5"
+                          height="18"
+                          rx="2.5"
+                          fill="#3D3D43"
+                        />
+                      </svg>
+                    </span>
+                  </span>
+                  <span class="play">
+                    <span>
+                      <svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M20.2589 10.7397C21.247 11.3156 21.247 12.6844 20.2589 13.2603L7.35603 20.781C6.32416 21.3824 5 20.6741 5 19.5207L5 4.4793C5 3.32588 6.32416 2.61757 7.35604 3.21902L20.2589 10.7397Z"
+                          fill="#3D3D43"
+                        />
+                      </svg>
+                    </span>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
         </section>
 
         <!-- 여행 코스 추천 영역 -->
@@ -1212,10 +1375,7 @@
                       </li>
                       <li>
                         <a href="#">
-                          <img
-                            src="assets/icons/sns_facebook24.svg"
-                            alt="페이스북"
-                          />
+                          <img src="assets/svg/facebook.svg" alt="페이스북" />
                         </a>
                       </li>
                       <li>
@@ -1318,12 +1478,19 @@
         </footer>
       </footer>
     </div>
+
+    <!-- modal -->
+    <div class="modal">
+      <div class="modal-inner">
+        <strong>안녕하세요!</strong>
+        <p>
+          UIUX를 공부하고 있는 학생입니다. 대한민국 구석구석 사이트를 클론코딩
+          하고 있습니다. 이 페이지는 스터디용으로만 제작했음을 알려드립니다.
+          문제 발생 시 즉각 조치할테니 아래로 연락 주시길 바랍니다. 감사합니다.
+        </p>
+        <a href="mailto:choichris0127@gmail.com">이메일 보내기</a>
+        <button class="modal-close">닫기</button>
+      </div>
+    </div>
   </body>
 </html>
-
-<ul>
-  <li><a href="#">임시링크</a></li>
-  <li><a href="#">임시링크</a></li>
-  <li><a href="#">임시링크</a></li>
-  <li><a href="#">임시링크</a></li>
-</ul>
