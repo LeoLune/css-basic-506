@@ -641,8 +641,7 @@ button:focus-visible {
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: var(--lh-tight);
-=======
->>>>>>> 8b71481fcf7467d88caa3e6796dab6323fbf16d1
+
 }
 /* main styling end */
 
@@ -651,7 +650,7 @@ button:focus-visible {
   width: 100%;
   background-color: violet;
 }
-<<<<<<< HEAD
+
 /* footer styling end */
 
 /* study modal */
@@ -699,6 +698,6 @@ button:focus-visible {
   font-size: 18px;
   font-weight: 800;
 }
-=======
+
 /* footer styling end */
->>>>>>> 8b71481fcf7467d88caa3e6796dab6323fbf16d1
+
