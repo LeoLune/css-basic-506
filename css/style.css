@@ -583,7 +583,6 @@ button:focus-visible {
 .sw-ai .page-btn button span svg path {
   stroke: #3d3d43;
   stroke-width: var(--stroke-slide-nav);
-<<<<<<< HEAD
 }
 
 .promo-banner {
@@ -641,7 +640,6 @@ button:focus-visible {
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: var(--lh-tight);
-
 }
 /* main styling end */
 
@@ -698,6 +696,3 @@ button:focus-visible {
   font-size: 18px;
   font-weight: 800;
 }
-
-/* footer styling end */
-
