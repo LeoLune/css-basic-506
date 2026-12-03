@@ -58,6 +58,12 @@ button:focus-visible {
   width: 100%;
 }
 
+/* Swiper navigation button svg 컬러 초기화 */
+.swiper-button-prev svg,
+.swiper-button-next svg {
+  fill: none;
+}
+
 /* header styling start */
 .header {
   position: fixed;
@@ -872,6 +878,13 @@ button:focus-visible {
     rgba(var(--base-rgb), 0.85) 55.48%,
     rgba(var(--base-rgb), 1) 100%
   );
+  max-height: 56px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .sw-healing-travel .swiper-slide a .tit strong {
@@ -880,13 +893,138 @@ button:focus-visible {
   right: var(--space-8);
   bottom: 25px;
   font-size: var(--fs-lg);
-  font-weight: 500;
+  font-weight: var(--fw-semibold);
   line-height: 28px;
   letter-spacing: var(--ls-base);
   color: var(--color-white);
 }
 
 .sw-healing-travel .page-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  margin: 24px 0 0;
+  padding: 0 88px;
+  margin-top: 24px;
+}
+
+.sw-healing-travel .page-btn button {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sw-healing-travel .page-btn .swiper-button-prev {
+  position: absolute;
+  left: 0;
+  top: auto;
+  margin: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-white);
+  border: 1px solid #949499;
+}
+
+.sw-healing-travel .page-btn .swiper-button-next {
+  position: absolute;
+  right: 0;
+  top: auto;
+  margin: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-white);
+  border: 1px solid #949499;
+}
+
+.sw-healing-travel .page-btn .swiper-button-prev .lt {
+  transform: rotate(90deg);
+}
+
+.sw-healing-travel .page-btn .swiper-button-next .rt {
+  transform: rotate(-90deg);
+}
+
+.sw-healing-travel .page-btn .swiper-button-next span,
+.sw-healing-travel .page-btn .swiper-button-prev span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+}
+
+.sw-healing-travel .page-btn .swiper-button-next span svg,
+.sw-healing-travel .page-btn .swiper-button-prev span svg {
+  width: 100%;
+  height: 100%;
+}
+
+.sw-healing-travel .page-btn .swiper-button-next span svg,
+.sw-healing-travel .page-btn .swiper-button-prev span svg path {
+  stroke: #3d3d43;
+  stroke-width: var(--stroke-slide-nav);
+}
+
+.sw-healing-travel .page-btn .swiper-pagination {
+  position: static;
+  display: flex;
+  gap: var(--space-2);
+}
+
+.sw-healing-travel .page-btn .swiper-pagination swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background-color: #8e8e8e;
+  opacity: 1;
+}
+
+.sw-healing-travel
+  .page-btn
+  .swiper-pagination
+  .swiper-pagination-bullet-active {
+  width: 16px;
+  height: 8px;
+  border-radius: 50px;
+  background-color: #3d3d43;
+}
+
+.trend-travel {
+  position: relative;
+  text-align: center;
+  margin: 72px 0 0;
+}
+
+.trend-travel .bg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 435px;
+  z-index: 0;
+  background: linear-gradient(
+    271.73deg,
+    #aee5fb -7.24%,
+    #d0e0f5 49.3%,
+    #ffdef6 105.84%
+  );
+}
+
+.trend-travel h3 {
+  padding: 49px 0 0;
+  font-size: var(--fs-section);
+  font-weight: var(--fw-extrabold);
+  letter-spacing: var(--ls-base);
+  line-height: var(--lh-title);
+}
+
+.sw-trend-travel {
+  padding: 133px 0 0;
+  z-index: 1;
 }
 
 /* main styling end */
