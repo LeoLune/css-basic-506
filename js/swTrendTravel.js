@@ -1,7 +1,7 @@
 var swTrendTravel = new Swiper(".sw-trend-travel", {
   slidesPerView: "auto",
   centeredSlides: true,
-  Loop: true,
+  loop: true,
   spaceBetween: 20,
   pagination: {
     el: ".sw-trend-travel .swiper-pagination",

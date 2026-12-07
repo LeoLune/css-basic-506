@@ -122,6 +122,30 @@
   - [ ] 카드 칸 `flex-shrink: 0` 확인 ⏸️ 보류 (Swiper 연결 때 — Swiper CSS가 정하는 값)
 - [x] 카드 1개를 먼저 완성한 다음, 여러 개로 늘리기 (AI 카드 3장 — 요약글 6줄 말줄임, 바로가기 `bottom` 배치)
   - [ ] 바로가기 굵기 원본 700 ⏸️ 보류 (지금 500 — 글꼴 파일이 Variable이라 굵어 보이는 문제, 글꼴 연결 정리 때)
+- [x] 홍보 배너 1: 원본 측정 (`docs/reference/promo-banner.md`) + HTML 원본 구조로 작성 — Claude 작성
+- [x] 홍보 배너 1에 클래스 이름 붙이기 (Swiper 구조 포함) — 학생이 Swiper 직접 연결(`js/swPromoBanner.js`)
+- [x] 홍보 배너 1 상자·그림 배치·배경색 (absolute · % 너비 · object-fit)
+- [x] 홍보 배너 1 글자 (제목·설명·슬라이드별 색) — 보완 완료(색 `#`, 자간 토큰)
+- [x] 홍보 배너 1 페이지 표시·일시정지 (+ 학생이 JS로 정지·재생 버튼 구현) — 숫자 칸 gap 보완 완료
+- [x] 여행 코스 추천: 원본 측정 (`docs/reference/course.md`) + HTML 원본 구조로 작성 — Claude 작성
+- [x] 여행 코스 추천에 클래스 이름 붙이기 (Swiper 구조 포함)
+- [x] 여행 코스 영역·제목·카드 상자 — ⏸️ 복사한 슬라이드·점 6개는 JS 단계에서
+- [x] 여행 코스 카드 제목 그라데이션·좋아요 버튼 — 그라데이션은 학생 요청으로 Claude 작성 · ⏸️ 제목 굵기 700은 글꼴 정리 때
+- [x] 여행 코스 이전·다음 버튼·점 — Swiper CSS의 margin·svg fill 덮어쓰기
+- [x] 색다른 주제: 원본 측정 (`docs/reference/theme.md`) + HTML 원본 구조로 작성 (16장) — Claude 작성
+- [x] 색다른 주제에 클래스 이름 붙이기 (Swiper 구조 포함) — 학생 요청으로 Claude 작성
+- [x] 색다른 주제 영역·배경·제목
+- [x] 색다른 주제 아치 카드 (사진·흰 글자 칸·그림자) — filter: drop-shadow, flex 자식 너비 100%
+- [x] 색다른 주제 이전·다음 버튼·숫자·진행 막대 — Swiper 버튼 left·top·margin·크기 덮어쓰기 (학생 요청으로 정답 봄) · ⏸️ 숫자 칸 굵기 700은 글꼴 정리 때
+- [x] 축제·공연·행사: 원본 측정 (`docs/reference/festival.md`) + HTML 원본 구조로 작성 (12장) — Claude 작성
+- [x] 축제·공연·행사에 클래스 이름 붙이기 (Swiper 구조 포함) — 학생 요청으로 Claude 작성 (색다른 주제 이름 다시 쓰기)
+- [x] 축제·공연·행사 영역·제목·더보기 — 위 margin 72 · 테두리 · 위 padding 72, em 자간은 계산된 px로 상속
+- [x] 축제·공연·행사 카드 (사진·제목·날짜) — 한 줄 말줄임, swiper.css text-align 덮어쓰기 (카드 위치·정렬은 정답 봄)
+- [x] 축제·공연·행사 이전·다음 버튼·숫자·진행 막대 — position: static, 버튼 bottom 0 (정답 봄)
+- [x] 이벤트: 원본 측정 (`docs/reference/event.md`) + HTML 원본 구조(10장)·클래스 이름·style.css 빈 선택자 — 학생 요청으로 Claude 작성
+- [x] 리팩토링: `css/components.css` 만들기 — 화살표 버튼·아이콘, 숫자·진행 막대, 더보기를 부품으로 (학생 요청으로 Claude 작성, 2026-12-07) · 여행 코스 아이콘 svg 16 → 원본 14
+- [x] 리팩토링 P-1·P-2·P-4: 토큰(회색 단계·72px·6px), 버튼 크기 변수 `--btn-size`, 카드 부품 `.card` (`docs/refactor-plan.md`) — 학생 요청으로 Claude 작성
+- [ ] 이벤트 영역·제목·더보기 (1304 상자, 좌우 12)
 - [ ] `flex-wrap`과 `gap`으로 줄바꿈과 간격 맞추기
 - [x] AI 카드 이름표·제목 줄·동그란 사진 (아이콘 `flex: 0 0 16px`, 새 토큰 `--color-primary-50`)
 - [x] 제목이 길면 말줄임표(…)로 자르기 (AI 카드 제목 2줄 `-webkit-line-clamp`)
