@@ -32,6 +32,8 @@
     <script src="js/swHealingTravel.js" defer></script>
     <script src="js/swTrendTravel.js" defer></script>
     <script src="js/swOngoingEvent.js" defer></script>
+    <script src="js/swMainEvent.js" defer></script>
+    <script src="js/swPromoBannerBox.js" defer></script>
   </head>
 
   <body>
@@ -785,6 +787,8 @@
                 </button>
               </div>
             </div>
+            <!-- 점 모양 페이지 표시: 점은 Swiper가 만들어요 -->
+            <div class="swiper-pagination swiper-pagination-bullets"></div>
           </div>
         </section>
 
@@ -1976,7 +1980,6 @@
           </div>
         </section>
 
-        <!-- 메인 이벤트 영역 (2026-12-07 원본 구조 기준, docs/reference/event.md 참고) -->
         <section class="main-event">
           <h3>이벤트</h3>
           <!-- Swiper 구조(swiper > swiper-wrapper > swiper-slide), 원본 10장 (2026-12-07)
@@ -1985,154 +1988,160 @@
             <div class="swiper-wrapper">
               <!-- 카드 1 (원본 1) -->
               <div class="swiper-slide">
-                <a href="#">
-                  <span class="event-img">
+                <a href="#" class="card card-boxed">
+                  <span class="card-img">
                     <img
                       src="assets/images/main_event_1.png"
                       alt="내맘대로 눈밭 그림대회"
                     />
-                    <em>진행중</em>
+                    <em class="card-badge">진행중</em>
                   </span>
-                  <strong>내맘대로 눈밭 그림대회</strong>
-                  <span class="date">2026. 12. 2. ~ 2026. 12. 10.</span>
+                  <strong class="card-title">내맘대로 눈밭 그림대회</strong>
+                  <span class="card-date">2026. 12. 2. ~ 2026. 12. 10.</span>
                 </a>
               </div>
               <!-- 카드 2 (원본 2) -->
               <div class="swiper-slide">
-                <a href="#">
-                  <span class="event-img">
+                <a href="#" class="card card-boxed">
+                  <span class="card-img">
                     <img
                       src="assets/images/main_event_2.png"
                       alt="전통시장 구석구석, 맞춤형 나만의 여행 집사! AI 관광집사 오픈 이벤트!"
                     />
-                    <em>진행중</em>
+                    <em class="card-badge">진행중</em>
                   </span>
-                  <strong
+                  <strong class="card-title"
                     >전통시장 구석구석, 맞춤형 나만의 여행 집사! AI 관광집사
                     오픈 이벤트!</strong
                   >
-                  <span class="date">2026. 12. 1. ~ 2026. 12. 9.</span>
+                  <span class="card-date">2026. 12. 1. ~ 2026. 12. 9.</span>
                 </a>
               </div>
               <!-- 카드 3 (원본 3) -->
               <div class="swiper-slide">
-                <a href="#">
-                  <span class="event-img">
+                <a href="#" class="card card-boxed">
+                  <span class="card-img">
                     <img
                       src="assets/images/main_event_3.png"
                       alt="[대한민국 구석구석 X 서울 은평구청] 따박따박 은평 탐험! SNS 인증샷 이벤트"
                     />
-                    <em>진행중</em>
+                    <em class="card-badge">진행중</em>
                   </span>
-                  <strong
+                  <strong class="card-title"
                     >[대한민국 구석구석 X 서울 은평구청] 따박따박 은평 탐험! SNS
                     인증샷 이벤트</strong
                   >
-                  <span class="date">2026. 11. 27. ~ 2026. 12. 13.</span>
+                  <span class="card-date">2026. 11. 27. ~ 2026. 12. 13.</span>
                 </a>
               </div>
               <!-- 카드 4 (원본 4) -->
               <div class="swiper-slide">
-                <a href="#">
-                  <span class="event-img">
+                <a href="#" class="card card-boxed">
+                  <span class="card-img">
                     <img
                       src="assets/images/main_event_4.png"
                       alt="한국의료비즈니스센터 가입 이벤트"
                     />
-                    <em>진행중</em>
+                    <em class="card-badge">진행중</em>
                   </span>
-                  <strong>한국의료비즈니스센터 가입 이벤트</strong>
-                  <span class="date">2026. 11. 26. ~ 2026. 12. 18.</span>
+                  <strong class="card-title"
+                    >한국의료비즈니스센터 가입 이벤트</strong
+                  >
+                  <span class="card-date">2026. 11. 26. ~ 2026. 12. 18.</span>
                 </a>
               </div>
               <!-- 카드 5 (원본 5) -->
               <div class="swiper-slide">
-                <a href="#">
-                  <span class="event-img">
+                <a href="#" class="card card-boxed">
+                  <span class="card-img">
                     <img
                       src="assets/images/main_event_5.png"
                       alt="야간관광 테마관 운영 만족도 조사"
                     />
-                    <em>진행중</em>
+                    <em class="card-badge">진행중</em>
                   </span>
-                  <strong>야간관광 테마관 운영 만족도 조사</strong>
-                  <span class="date">2026. 11. 25. ~ 2026. 12. 8.</span>
+                  <strong class="card-title"
+                    >야간관광 테마관 운영 만족도 조사</strong
+                  >
+                  <span class="card-date">2026. 11. 25. ~ 2026. 12. 8.</span>
                 </a>
               </div>
               <!-- 카드 6 (원본 6) -->
               <div class="swiper-slide">
-                <a href="#">
-                  <span class="event-img">
+                <a href="#" class="card card-boxed">
+                  <span class="card-img">
                     <img
                       src="assets/images/main_event_6.png"
                       alt="관광인력전문포털(관광인) 사이트 이용 만족도 조사 이벤트"
                     />
-                    <em>진행중</em>
+                    <em class="card-badge">진행중</em>
                   </span>
-                  <strong
+                  <strong class="card-title"
                     >관광인력전문포털(관광인) 사이트 이용 만족도 조사
                     이벤트</strong
                   >
-                  <span class="date">2026. 11. 24. ~ 2026. 12. 9.</span>
+                  <span class="card-date">2026. 11. 24. ~ 2026. 12. 9.</span>
                 </a>
               </div>
               <!-- 카드 7 (원본 7) -->
               <div class="swiper-slide">
-                <a href="#">
-                  <span class="event-img">
+                <a href="#" class="card card-boxed">
+                  <span class="card-img">
                     <img
                       src="assets/images/main_event_7.jpg"
                       alt="전통시장 설문조사 이벤트"
                     />
-                    <em>진행중</em>
+                    <em class="card-badge">진행중</em>
                   </span>
-                  <strong>전통시장 설문조사 이벤트</strong>
-                  <span class="date">2026. 11. 16. ~ 2026. 12. 10.</span>
+                  <strong class="card-title">전통시장 설문조사 이벤트</strong>
+                  <span class="card-date">2026. 11. 16. ~ 2026. 12. 10.</span>
                 </a>
               </div>
               <!-- 카드 8 (원본 8) -->
               <div class="swiper-slide">
-                <a href="#">
-                  <span class="event-img">
+                <a href="#" class="card card-boxed">
+                  <span class="card-img">
                     <img
                       src="assets/images/main_event_8.png"
                       alt="[대한민국 구석구석X남원시청] 늦가을 여행으로 찜! 남원 여행 버킷리스트 OX퀴즈"
                     />
-                    <em class="is-winner">당첨자 발표</em>
+                    <em class="card-badge is-winner">당첨자 발표</em>
                   </span>
-                  <strong
+                  <strong class="card-title"
                     >[대한민국 구석구석X남원시청] 늦가을 여행으로 찜! 남원 여행
                     버킷리스트 OX퀴즈</strong
                   >
-                  <span class="date">2026. 11. 16. ~ 2026. 11. 29.</span>
+                  <span class="card-date">2026. 11. 16. ~ 2026. 11. 29.</span>
                 </a>
               </div>
               <!-- 카드 9 (원본 9) -->
               <div class="swiper-slide">
-                <a href="#">
-                  <span class="event-img">
+                <a href="#" class="card card-boxed">
+                  <span class="card-img">
                     <img
                       src="assets/images/main_event_9.png"
                       alt="DMZ 평화관광 테마관 운영 만족도 조사"
                     />
-                    <em class="is-winner">당첨자 발표</em>
+                    <em class="card-badge is-winner">당첨자 발표</em>
                   </span>
-                  <strong>DMZ 평화관광 테마관 운영 만족도 조사</strong>
-                  <span class="date">2026. 11. 12. ~ 2026. 12. 1.</span>
+                  <strong class="card-title"
+                    >DMZ 평화관광 테마관 운영 만족도 조사</strong
+                  >
+                  <span class="card-date">2026. 11. 12. ~ 2026. 12. 1.</span>
                 </a>
               </div>
               <!-- 카드 10 (원본 10) -->
               <div class="swiper-slide">
-                <a href="#">
-                  <span class="event-img">
+                <a href="#" class="card card-boxed">
+                  <span class="card-img">
                     <img
                       src="assets/images/main_event_10.png"
                       alt="당신의 원픽 바다는?"
                     />
-                    <em class="is-winner">당첨자 발표</em>
+                    <em class="card-badge is-winner">당첨자 발표</em>
                   </span>
-                  <strong>당신의 원픽 바다는?</strong>
-                  <span class="date">2026. 11. 10. ~ 2026. 11. 22.</span>
+                  <strong class="card-title">당신의 원픽 바다는?</strong>
+                  <span class="card-date">2026. 11. 10. ~ 2026. 11. 22.</span>
                 </a>
               </div>
             </div>
@@ -2216,10 +2225,171 @@
           </a>
         </section>
 
-        <!-- 홍보 배너 영역 2 -->
-        <section>
-          <!-- swiper slide -->
-          <div></div>
+        <!-- 홍보 배너 영역 2 (2026-12-08 원본 구조 기준, docs/reference/promo-banner.md "홍보 배너 2" 참고)
+             - 배너 1(화면 전체 폭)과 달리 1280 상자 안의 둥근 배너, 점(bullets) 페이지 표시 -->
+        <section class="promo-banner-box">
+          <!-- Swiper 구조(swiper > swiper-wrapper > swiper-slide), 원본 7장 (2026-12-08) -->
+          <div class="swiper sw-promo-banner-box">
+            <div class="swiper-wrapper">
+              <!-- 배너 1 (원본 1) — 배경색·글자색은 원본 데이터(style 속성) -->
+              <div class="swiper-slide">
+                <a href="#" style="background-color: #ed6628">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_box_1.png" alt="" />
+                  </span>
+                  <div class="cont">
+                    <strong style="color: #ffffff"
+                      >대한민국 관광사진전 시선너머</strong
+                    >
+                    <p style="color: #ffffff">
+                      BEYOND THE FRAME : YOUR NEXT KOREA
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <!-- 배너 2 (원본 2) — 배경색·글자색은 원본 데이터(style 속성) -->
+              <div class="swiper-slide">
+                <a href="#" style="background-color: #b4f0f6">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_box_2.png" alt="" />
+                  </span>
+                  <div class="cont">
+                    <strong style="color: #3d3d3d"
+                      >배지 모으고 선물 받자💝</strong
+                    >
+                    <p style="color: #3d3d3d">대구석 리워드 서비스, 배지랜드</p>
+                  </div>
+                </a>
+              </div>
+              <!-- 배너 3 (원본 3) — 배경색·글자색은 원본 데이터(style 속성) -->
+              <div class="swiper-slide">
+                <a href="#" style="background-color: #784632">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_box_3.png" alt="" />
+                  </span>
+                  <div class="cont">
+                    <strong style="color: #ffffff"
+                      >올해 최고의 K-관광마켓은 어디인가요?</strong
+                    >
+                    <p style="color: #ffffff">
+                      당신이 생각하는 올해 최고의 전통시장에 한 표를 보내주세요!
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <!-- 배너 4 (원본 4) — 배경색·글자색은 원본 데이터(style 속성) -->
+              <div class="swiper-slide">
+                <a href="#" style="background-color: #b3f2b3">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_box_4.png" alt="" />
+                  </span>
+                  <div class="cont">
+                    <strong style="color: #3d3d3d"
+                      >대한민국 구석구석 Wallpaper</strong
+                    >
+                    <p style="color: #3d3d3d">지금 바로 소장해보세요!</p>
+                  </div>
+                </a>
+              </div>
+              <!-- 배너 5 (원본 5) — 배경색·글자색은 원본 데이터(style 속성) -->
+              <div class="swiper-slide">
+                <a href="#" style="background-color: #8fdaff">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_box_5.png" alt="" />
+                  </span>
+                  <div class="cont">
+                    <strong style="color: #3d3d3d"
+                      >나를 위한 국내 여행지 추천! AI 콕콕</strong
+                    >
+                    <p style="color: #3d3d3d">
+                      나의 성향에 맞는 숨겨진 국내 여행지들을 만나보세요!
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <!-- 배너 6 (원본 6) — 배경색·글자색은 원본 데이터(style 속성) -->
+              <div class="swiper-slide">
+                <a href="#" style="background-color: #f1e2ff">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_box_6.png" alt="" />
+                  </span>
+                  <div class="cont">
+                    <strong style="color: #3d3d3d">여행을 PLAY 하다</strong>
+                    <p style="color: #3d3d3d">소리로 듣는 여행, 오디(Odii)</p>
+                  </div>
+                </a>
+              </div>
+              <!-- 배너 7 (원본 7) — 배경색·글자색은 원본 데이터(style 속성) -->
+              <div class="swiper-slide">
+                <a href="#" style="background-color: #1f70ea">
+                  <span class="banner-img">
+                    <img src="assets/images/promo_banner_box_7.png" alt="" />
+                  </span>
+                  <div class="cont">
+                    <strong style="color: #ffffff">디지털 관광주민증</strong>
+                    <p style="color: #ffffff">
+                      지역별 명예 주민증 받고 혜택 챙겨 알뜰한 여행 떠나보세요!
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <!-- 점 + 정지/재생 버튼 (점은 Swiper pagination type: bullets가 만들어요) -->
+            <div class="page-btn">
+              <div class="swiper-pagination"></div>
+              <div class="rolling">
+                <button class="icon-pg-play" aria-label="홍보배너 롤링 정지">
+                  <span class="stop">
+                    <span>
+                      <svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                        aria-hidden="true"
+                      >
+                        <rect
+                          x="5"
+                          y="3"
+                          width="5"
+                          height="18"
+                          rx="2.5"
+                          fill="#3D3D43"
+                        />
+                        <rect
+                          x="14"
+                          y="3"
+                          width="5"
+                          height="18"
+                          rx="2.5"
+                          fill="#3D3D43"
+                        />
+                      </svg>
+                    </span>
+                  </span>
+                  <span class="play">
+                    <span>
+                      <svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M20.2589 10.7397C21.247 11.3156 21.247 12.6844 20.2589 13.2603L7.35603 20.781C6.32416 21.3824 5 20.6741 5 19.5207L5 4.4793C5 3.32588 6.32416 2.61757 7.35604 3.21902L20.2589 10.7397Z"
+                          fill="#3D3D43"
+                        />
+                      </svg>
+                    </span>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
         </section>
 
         <!-- 여행 소식 영역 -->
